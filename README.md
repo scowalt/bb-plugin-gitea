@@ -11,11 +11,13 @@ Browse and act on Gitea issues and pull requests from BB, and let a BB agent fix
 ## Install
 
 ```sh
-bb plugin install 'git:https://github.com/scowalt/bb-plugin-gitea.git@^1.2.0'
+bb plugin install https://github.com/scowalt/bb-plugin-gitea.git
 bb plugin update gitea --yes   # later, to update
 ```
 
-The plugin id is `gitea` and it adds the `bb gitea` command. This fork's releases are published at [scowalt/bb-plugin-gitea](https://github.com/scowalt/bb-plugin-gitea/releases); the original upstream is [Nick-Motion/bb-plugin-gitea](https://github.com/Nick-Motion/bb-plugin-gitea).
+This installs `main`, and an update takes its latest commit. An install pinned to a tag or tracking a version range gets nothing newer than `v1.0.9`, the last tag. To move it to `main`, note your settings with `bb plugin config gitea`, run `bb plugin remove gitea`, which deletes them, and install again.
+
+The plugin id is `gitea` and it adds the `bb gitea` command. This fork is [scowalt/bb-plugin-gitea](https://github.com/scowalt/bb-plugin-gitea); the original upstream is [Nick-Motion/bb-plugin-gitea](https://github.com/Nick-Motion/bb-plugin-gitea).
 
 ## Configure
 
